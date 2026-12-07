@@ -9,15 +9,24 @@
 
 ### ✦ Hi, I'm Renad
 
-I'm a Software Engineer and Computer Science graduate from Taibah University who likes software that is clear, maintainable and built to grow.
+I'm a Software Engineer and Computer Science graduate from Taibah University, interested in building reliable, maintainable, and scalable software.
 
-As an Application Developer at a tech company, I build Android features with Kotlin and Jetpack Compose, develop reusable components, explore cross-platform architecture with Kotlin Multiplatform, and integrate on-device AI into mobile apps.
+My professional experience is in application development, working on enterprise applications using Kotlin, Jetpack Compose, Kotlin Multiplatform, Flutter, and REST APIs.
 
-I'm now growing toward full-stack and backend engineering, learning C#, .NET and modern web development through Microsoft's Full-Stack Developer Professional Certificate.
+I'm particularly interested in software architecture, clean code, backend development, and the intersection of software engineering and artificial intelligence.
 
-I enjoy untangling problems, trying new tools and improving a little every day, usually with a cup of coffee nearby.
+Currently, I'm expanding my skills in full-stack development with C#, .NET, ASP.NET Core, and Angular through continuous learning and hands-on projects.
 
-**Based in** Madinah, Saudi Arabia · **Languages** Arabic (native), English
+I enjoy solving problems, exploring new technologies, and turning ideas into working software — usually with a cup of coffee nearby. ☕
+
+**Based in:** Saudi Arabia  **Languages:** Arabic (Native) · English
+
+### Currently Exploring
+
+- Full-Stack & Backend Development
+- Software Architecture & System Design
+- Artificial Intelligence & AI-Powered Applications
+- Cross-Platform Development
 
 <br clear="right"/>
 
