@@ -129,6 +129,7 @@ I enjoy solving problems, exploring new technologies, and turning ideas into wor
 <p align="center"><em>"First, solve the problem. Then, write the code."</em><br/><sub>— John Johnson</sub></p>
 
 <p align="center">
+    <a href="https://renad-alhazmi.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/btn-portfolio-dark.svg"/><img src="assets/ui/btn-portfolio-light.svg" height="48" alt="Portfolio"/></picture></a>
   <a href="https://www.linkedin.com/in/renad-alhazmi-764b49321"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/btn-linkedin-dark.svg"/><img src="assets/ui/btn-linkedin-light.svg" height="48" alt="LinkedIn"/></picture></a>
   <a href="https://github.com/R-1102"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/btn-github-dark.svg"/><img src="assets/ui/btn-github-light.svg" height="48" alt="GitHub"/></picture></a>
   <a href="https://github.com/R-1102?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/btn-repos-dark.svg"/><img src="assets/ui/btn-repos-light.svg" height="48" alt="Repositories"/></picture></a>
